@@ -4,7 +4,7 @@ This Wiki is currently editable by anyone with a GitHub account and is intended 
 
 # Audience
 
-The users of this standard are represented across the amateur radio community in many different roles. It's intended that a contest definition can be utilised by all of the following community roles:
+The users of this standard are represented across the amateur radio community in many different roles. It's intended that a contest definition can be utilised by all of the following:
 
 * Organisers - people who validate the rules, manage, coordinate, publicise and promote an amateur contest.
 * Participants - amateurs who use the rules to operate their amateur station to make contacts in a contest.
