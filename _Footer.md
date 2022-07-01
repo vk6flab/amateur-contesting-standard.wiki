@@ -1,0 +1,1 @@
+This is a collaborative effort and you should consider others when making any edits.
