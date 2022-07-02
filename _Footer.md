@@ -1,1 +1,1 @@
-This is a collaborative effort and you should consider others when making any edits.
+This is a collaborative effort and you should be considerate of others when making any edits.
